@@ -1,0 +1,6 @@
+control_freq: 10.0 # (Hz)
+goal_reached_dist: 0.2 # (m)
+max_path_dist: 1.5 # (m)
+look_ahead_dist: 0.35 # (m)
+max_velocity:    0.4 # (m/s)
+max_angular_rate: 1.7 # (rad/s)
